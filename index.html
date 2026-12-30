@@ -21,6 +21,7 @@
 <button class="navbtn" data-view="playground"><span class="navicon">⌘</span> Consola Lua</button>
 <button class="navbtn" data-view="quiz"><span class="navicon">◈</span> Desafíos</button>
 <button class="navbtn" data-view="roblox"><span class="navicon">▣</span> Scripts y objetos</button>
+<button class="navbtn" data-view="languages"><span class="navicon">⌘</span> Más lenguajes</button>
 <div class="progressbox"><b>Tu progreso</b><div class="bar"><span id="sidebarBar"></span></div><div class="tiny muted" id="progressText">0 de 12 lecciones</div></div>
 </aside>
 <main>
@@ -40,7 +41,23 @@ print("Nivel:", nivel)
 print("Siguiente nivel:", nivel + 1)</textarea><div class="autocomplete" id="autocompleteBox" role="listbox" aria-label="Sugerencias de código"></div><div class="editoractions"><button class="primary" id="runCode">▶ Ejecutar código</button><button class="secondary" id="clearCode">Limpiar salida</button><button class="secondary" id="exampleCode">Cargar ejemplo</button></div><div class="editortop"><span>▸ SALIDA DE CONSOLA</span><span id="runStatus">Listo</span></div><div class="consoleout" id="consoleOutput"><span class="hint">La salida aparecerá aquí cuando ejecutes tu código.</span></div></div><div class="sectionhead"><h2>Misiones de programación</h2><span class="tag">NUEVO · LABORATORIO</span></div>
 <div class="card" style="margin-bottom:16px"><div class="eyebrow" id="missionLevel">MISIÓN 1 · FUNDAMENTOS</div><h2 id="missionTitle" style="margin:7px 0">Tu primer mensaje</h2><p id="missionDesc" class="muted">Muestra el texto ¡Hola, Roblox! usando print().</p><div class="callout" id="missionHint">La pista aparecerá aquí.</div><div style="display:flex;gap:9px;flex-wrap:wrap"><button class="primary" id="checkMission">Comprobar misión</button><button class="secondary" id="showHint">Ver pista</button><span class="muted tiny" id="missionStatus" style="align-self:center">Recompensa: +20 XP</span></div></div>
 <div class="callout">Consejo: prueba <code>local monedas = 20</code> y después <code>print(monedas * 2)</code>. La consola reconoce variables, print, números, texto, operaciones y concatenación con ..</div></section>
-<section class="view" id="roblox"><div class="eyebrow">APRENDE A CREAR EN ROBLOX</div><h1>Scripts, tipos y objetos</h1><p class="muted">Aprende qué hace cada tipo de script, dónde colocarlo y cómo usar objetos de Roblox Studio.</p><div class="sectionhead"><h2>Tipos de script</h2><span class="tag">RUTA ROBLOX</span></div><div class="coursegrid" id="scriptCourses"></div><div class="sectionhead"><h2>Más objetos de Roblox</h2><span class="muted tiny">Toca uno para aprender</span></div><div class="coursegrid" id="objectCourses"></div><div class="card" id="robloxDetail" style="margin-top:16px;display:none"><div class="eyebrow" id="robloxDetailType">GUÍA</div><h2 id="robloxDetailTitle"></h2><p id="robloxDetailDesc" class="muted"></p><h3>Ejemplo de código</h3><pre class="code" id="robloxDetailCode"></pre><div class="callout" id="robloxDetailTip"></div><button class="primary" id="sendRobloxExample">Probar ejemplo en consola</button></div></section><section class="view" id="quiz"><div class="eyebrow">COMPRUEBA LO QUE SABES</div><h1>Desafío rápido</h1><div class="card" style="max-width:720px"><div class="muted tiny" id="quizCount">PREGUNTA 1 DE 5</div><h2 id="quizQuestion">¿Qué palabra se usa para declarar una variable local?</h2><div id="quizOptions"></div><div id="quizFeedback" class="callout" style="display:none"></div><button class="primary" id="nextQuiz" style="display:none">Siguiente pregunta →</button></div></section>
+<section class="view" id="roblox"><div class="eyebrow">APRENDE A CREAR EN ROBLOX</div><h1>Scripts, tipos y objetos</h1><p class="muted">Aprende qué hace cada tipo de script, dónde colocarlo y cómo usar objetos de Roblox Studio.</p><div class="sectionhead"><h2>Tipos de script</h2><span class="tag">RUTA ROBLOX</span></div><div class="coursegrid" id="scriptCourses"></div><div class="sectionhead"><h2>Más objetos de Roblox</h2><span class="muted tiny">Toca uno para aprender</span></div><div class="coursegrid" id="objectCourses"></div><div class="card" id="robloxDetail" style="margin-top:16px;display:none"><div class="eyebrow" id="robloxDetailType">GUÍA</div><h2 id="robloxDetailTitle"></h2><p id="robloxDetailDesc" class="muted"></p><h3>Ejemplo de código</h3><pre class="code" id="robloxDetailCode"></pre><div class="callout" id="robloxDetailTip"></div><button class="primary" id="sendRobloxExample">Probar ejemplo en consola</button></div></section><section class="view" id="languages">
+<div class="eyebrow">ACADEMIA MULTILENGUAJE</div>
+<h1>¿Qué quieres aprender?</h1>
+<p class="muted">Elige un lenguaje y explora sus fundamentos, ejemplos y para qué se utiliza. No necesitas aprenderlos todos a la vez: empieza por uno y avanza paso a paso.</p>
+<div class="sectionhead"><h2>Biblioteca de lenguajes</h2><span class="tag">SIN IMÁGENES · SOLO CÓDIGO</span></div>
+<div class="coursegrid" id="languageGrid"></div>
+<div class="card" id="languageDetail" style="display:none;margin-top:16px">
+<div class="eyebrow" id="languageCategory">RUTA DE APRENDIZAJE</div>
+<h2 id="languageTitle"></h2><p class="muted" id="languageDesc"></p>
+<h3>¿Qué aprenderás?</h3><div id="languageTopics" class="coursegrid"></div>
+<h3>Ejemplo inicial</h3><pre class="code" id="languageCode"></pre>
+<div class="callout" id="languageTip"></div>
+<div style="display:flex;gap:9px;flex-wrap:wrap"><button class="primary" id="copyLanguageCode">Copiar ejemplo</button><button class="secondary" id="languageBack">Volver a los lenguajes</button></div>
+<p class="tiny muted" style="margin-top:12px">Nota: los ejemplos se muestran para estudiar. La consola integrada de esta academia solo ejecuta un pequeño subconjunto educativo de Lua; los demás lenguajes necesitan su propio entorno.</p>
+</div>
+</section>
+<section class="view" id="quiz"><div class="eyebrow">COMPRUEBA LO QUE SABES</div><h1>Desafío rápido</h1><div class="card" style="max-width:720px"><div class="muted tiny" id="quizCount">PREGUNTA 1 DE 5</div><h2 id="quizQuestion">¿Qué palabra se usa para declarar una variable local?</h2><div id="quizOptions"></div><div id="quizFeedback" class="callout" style="display:none"></div><button class="primary" id="nextQuiz" style="display:none">Siguiente pregunta →</button></div></section>
 </main></div>
 <script>
 const lessons=[
@@ -153,5 +170,40 @@ const questions=[["¿Qué palabra declara una variable local?",["local","var","l
 let qi=0,answered=false,score=0;
 function drawQuiz(){$("quizCount").textContent="PREGUNTA "+(qi+1)+" DE "+questions.length;$("quizQuestion").textContent=questions[qi][0];$("quizOptions").innerHTML=questions[qi][1].map((o,i)=>'<button class="quizopt" data-answer="'+i+'">'+String.fromCharCode(65+i)+". "+o+'</button>').join("");$("quizFeedback").style.display="none";$("nextQuiz").style.display="none";answered=false;$("quizOptions").querySelectorAll("button").forEach(b=>b.onclick=()=>{if(answered)return;answered=true;let ok=+b.dataset.answer===questions[qi][2];if(ok){score++;xp+=10;save();b.classList.add("correct")}else{b.classList.add("wrong");$("quizOptions").children[questions[qi][2]].classList.add("correct")}$("quizFeedback").style.display="block";$("quizFeedback").textContent=(ok?"✓ ":"✕ ")+questions[qi][3];$("nextQuiz").style.display="inline-block";$("nextQuiz").textContent=qi===questions.length-1?"Ver resultado":"Siguiente pregunta →"})}
 $("nextQuiz").onclick=()=>{if(qi<questions.length-1){qi++;drawQuiz()}else{$("quizQuestion").textContent="¡Desafío terminado!";$("quizOptions").innerHTML="";$("quizFeedback").style.display="block";$("quizFeedback").textContent="Tu resultado: "+score+" de "+questions.length+". Ganaste "+score*10+" XP por respuestas correctas."; $("nextQuiz").textContent="Repetir desafío";$("nextQuiz").onclick=()=>{qi=0;score=0;drawQuiz()}}};drawQuiz();updateStats();
+
+const languageCatalog=[
+{ name:"HTML",kind:"Estructura web",desc:"Aprende a construir la estructura de páginas web con etiquetas, títulos, párrafos, enlaces, imágenes y formularios.",topics:["Etiquetas y elementos","Títulos y párrafos","Enlaces y listas","Formularios","Estructura semántica"],code:'<!doctype html>\n<html lang="es">\n<head>\n  <meta charset="UTF-8">\n  <title>Mi primera página</title>\n</head>\n<body>\n  <h1>¡Hola, mundo!</h1>\n  <p>Estoy aprendiendo HTML.</p>\n</body>\n</html>',tip:"HTML no es un lenguaje de programación: es un lenguaje de marcado que organiza el contenido de una página."},
+{ name:"CSS",kind:"Estilos web",desc:"Dale diseño a tus páginas: colores, tamaños, espacios, bordes, diseños adaptables y animaciones.",topics:["Selectores","Colores y tipografía","Margin y padding","Flexbox y Grid","Diseño responsive"],code:'body {\n  background: #101827;\n  color: white;\n  font-family: Arial, sans-serif;\n}\n\nbutton {\n  padding: 12px 18px;\n  border-radius: 10px;\n}',tip:"CSS trabaja junto con HTML para controlar cómo se ve una página."},
+{ name:"JavaScript",kind:"Programación web",desc:"Haz que una página responda a clics, cambie contenido, calcule datos y se comunique con servicios web.",topics:["Variables y constantes","Funciones","Condiciones y ciclos","DOM y eventos","Arrays y objetos"],code:'const boton = document.querySelector("button");\n\nboton.addEventListener("click", () => {\n  console.log("¡Botón presionado!");\n});',tip:"JavaScript puede ejecutarse en el navegador. No es lo mismo que Java."},
+{ name:"GDScript",kind:"Videojuegos · Godot",desc:"Aprende el lenguaje de scripting de Godot para controlar personajes, escenas, señales, interfaces y lógica de videojuegos.",topics:["Variables y funciones","Nodos y escenas","Señales","Condiciones y ciclos","Movimiento de personajes"],code:'extends Node2D\n\nfunc _ready():\n    print("¡Hola, Godot!")\n\nfunc saludar(nombre):\n    print("Hola, ", nombre)',tip:"GDScript se parece visualmente a Python, pero está diseñado para trabajar con el motor Godot."},
+{ name:"Python",kind:"Programación general",desc:"Empieza con un lenguaje muy usado en automatización, ciencia, aplicaciones, educación e inteligencia artificial.",topics:["Variables y tipos","if y bucles","Funciones","Listas y diccionarios","Módulos"],code:'nombre = "Roblox"\nmonedas = 25\n\nif monedas >= 10:\n    print("Hola", nombre)\n    print("Puedes comprar")',tip:"Python utiliza la indentación para definir bloques de código. Cuida los espacios al inicio de cada línea."},
+{ name:"C#",kind:"Aplicaciones y videojuegos",desc:"Conoce un lenguaje utilizado en aplicaciones .NET y en el desarrollo de videojuegos con Unity.",topics:["Variables y tipos","Clases y objetos","Métodos","Condiciones y ciclos","Listas"],code:'using System;\n\nclass Programa\n{\n    static void Main()\n    {\n        string nombre = "Alex";\n        Console.WriteLine("Hola " + nombre);\n    }\n}',tip:"C# y C++ son lenguajes distintos. C# suele utilizarse con .NET y también en proyectos de Unity."},
+{ name:"C++",kind:"Programación de sistemas",desc:"Explora fundamentos de un lenguaje compilado usado en software de alto rendimiento, motores y sistemas.",topics:["Variables y tipos","Condiciones y bucles","Funciones","Clases","Punteros y memoria (más adelante)"],code:'#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << "Hola, mundo!" << endl;\n    return 0;\n}',tip:"C++ tiene conceptos avanzados de memoria. Aprende primero variables, condiciones, ciclos y funciones."},
+{ name:"SQL",kind:"Bases de datos",desc:"Aprende a consultar y organizar información guardada en bases de datos mediante instrucciones SQL.",topics:["SELECT","WHERE","ORDER BY","INSERT y UPDATE","Tablas y relaciones"],code:'SELECT nombre, nivel\nFROM jugadores\nWHERE nivel >= 5\nORDER BY nivel DESC;',tip:"SQL sirve para consultar y administrar datos en bases de datos. Las distintas bases pueden tener pequeñas diferencias."},
+{ name:"Java",kind:"Aplicaciones",desc:"Aprende programación orientada a objetos con un lenguaje utilizado en aplicaciones, servicios y herramientas.",topics:["Variables y tipos","Condiciones y ciclos","Métodos","Clases y objetos","Colecciones"],code:'public class Main {\n    public static void main(String[] args) {\n        String nombre = "Alex";\n        System.out.println("Hola " + nombre);\n    }\n}',tip:"Java y JavaScript no son el mismo lenguaje, aunque sus nombres se parecen."}
+];
+function renderLanguageCatalog(){
+ $("languageGrid").innerHTML=languageCatalog.map((item,i)=>'<button class="course guide-card" type="button" data-language="'+i+'"><span class="num">'+item.kind.toUpperCase()+'</span><h3>'+item.name+'</h3><p>'+item.desc+'</p><span class="tag">Empezar a aprender →</span></button>').join("");
+ $("languageGrid").querySelectorAll("[data-language]").forEach(btn=>btn.onclick=()=>openLanguage(+btn.dataset.language));
+}
+function openLanguage(i){
+ const item=languageCatalog[i];
+ $("languageCategory").textContent=item.kind.toUpperCase();
+ $("languageTitle").textContent="Aprende "+item.name;
+ $("languageDesc").textContent=item.desc;
+ $("languageTopics").innerHTML=item.topics.map((topic,n)=>'<div class="course"><span class="num">TEMA '+(n+1)+'</span><h3>'+topic+'</h3><p>Aprende este concepto con explicaciones y ejercicios paso a paso.</p></div>').join("");
+ $("languageCode").textContent=item.code;
+ $("languageTip").textContent="Consejo: "+item.tip;
+ $("languageDetail").style.display="block";
+ $("languageDetail").scrollIntoView({behavior:"smooth",block:"start"});
+ $("copyLanguageCode").onclick=async()=>{
+   const code=item.code;
+   try{await navigator.clipboard.writeText(code);$("copyLanguageCode").textContent="¡Copiado!";}
+   catch(e){$("languageCode").focus?.();$("copyLanguageCode").textContent="Selecciona y copia el código";}
+ };
+}
+$("languageBack").onclick=()=>{$("languageDetail").style.display="none";$("languageGrid").scrollIntoView({behavior:"smooth",block:"start"})};
+renderLanguageCatalog();
+
 </script>
 </body></html>
