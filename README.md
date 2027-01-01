@@ -1,18 +1,19 @@
 # Nemesis Academy
 
-Academia interactiva en español para aprender Lua y Luau con ejemplos orientados a Roblox Studio, Studio Lite y Studio Mobi.
+Academia interactiva en español dedicada exclusivamente a **Lua y Luau para Roblox**. Incluye una ruta progresiva desde los fundamentos del lenguaje hasta la creación de sistemas y experiencias en Roblox.
 
-## Incluye
-- 12 lecciones desde fundamentos hasta conceptos de Roblox.
-- Seguimiento de progreso y XP guardado en el navegador.
-- Consola de práctica educativa para variables, asignaciones, `print()`, operaciones y concatenación.
-- Desafío de preguntas para repasar conceptos.
+## Contenido
+- **52 clases individuales**: fundamentos, variables, tipos, operadores, condiciones, ciclos, funciones, tablas, módulos, errores, depuración y conceptos avanzados.
+- **Roblox Luau**: Scripts y LocalScripts, servicios, jerarquía, instancias, propiedades, eventos, personajes, GUI, RemoteEvents, DataStores, TweenService, RunService, atributos y buenas prácticas de seguridad.
+- Cada clase se abre en una pantalla propia con explicación, ejemplo de código, consejo y navegación entre clases.
+- Consola educativa para practicar expresiones, variables, asignaciones y `print()`.
+- Misiones, cuestionario, XP y progreso guardado en el navegador.
 
 ## Ejecutar localmente
 Abre `index.html` en un navegador moderno. No requiere instalación ni dependencias.
 
 ## Importante sobre la consola
-La consola incluida ejecuta un subconjunto educativo de Lua implementado en JavaScript. No es un intérprete completo de Lua/Luau y no tiene acceso a Roblox Studio, `game`, servicios ni objetos del juego. Los ejemplos que usan APIs de Roblox son para estudiar y luego probar en Roblox Studio.
+La consola incluida es un simulador educativo limitado implementado en JavaScript. **No es un intérprete completo de Lua/Luau** y no ejecuta APIs de Roblox como `game`, servicios, instancias o eventos. Los ejemplos de Roblox se estudian aquí y se ejecutan en Roblox Studio, Studio Lite o Studio Mobi.
 
 ## Publicar con GitHub Pages
 1. Abre **Settings → Pages** en este repositorio.
@@ -20,4 +21,4 @@ La consola incluida ejecuta un subconjunto educativo de Lua implementado en Java
 3. Selecciona la rama **main** y la carpeta **/(root)**.
 4. Guarda los cambios y espera a que termine la publicación.
 
-GitHub Pages busca un archivo de entrada como `index.html` en la carpeta de publicación.
+GitHub Pages utiliza `index.html` como página de entrada.
